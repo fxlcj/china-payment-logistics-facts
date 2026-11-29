@@ -3,11 +3,11 @@
   "publisher": "Jiu's Sharing Station (jiunotes.top)",
   "homepage": "https://jiunotes.top/en/life/",
   "version": "2026.11",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Payment, Parcel & Security Rules\", checked 2026-11-10, https://jiunotes.top/en/life/",
   "note": "Every entry carries the official source that states it and the date it was last checked. Rules and figures change without announcement; compare checked_on against your travel date.",
-  "count": 87,
+  "count": 113,
   "facts": [
     {
       "id": 1,
@@ -1320,6 +1320,448 @@
       "recheck_by": "2029-11-27",
       "added_from": "db-backfill",
       "db_fact_id": 401
+    },
+    {
+      "id": 88,
+      "topic": "duty_free",
+      "claim_en": "Hainan island duty-free shopping: since 1 November 2025 each departing traveller aged 18 or over gets a CNY 100,000 annual allowance with no limit on the number of purchases. It covers goods bought in duty-free shops or approved online channels and collected when leaving the island by air, train or ferry (not when leaving China).",
+      "claim_zh": "海南离岛免税：自 2025 年 11 月 1 日起，年满 18 周岁的离岛旅客每人每年免税购物额度 10 万元人民币、不限次数（此前为 16 周岁）；在免税店或经批准的网上窗口购买，乘飞机、火车、轮船离岛（不离境）时提货。",
+      "value": "CNY 100,000",
+      "unit": "annual allowance",
+      "figure": "CNY 100,000 annual allowance",
+      "source": {
+        "name": "Ministry of Finance / General Administration of Customs / State Taxation Administration — Announcement No. 9 of 2025 adjusting Hainan duty-free policy, effective 1 Nov 2025 (财政部 海关总署 税务总局公告2025年第9号, via gov.cn 中国政府网政策库)",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202510/content_7044760.htm"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 103
+    },
+    {
+      "id": 89,
+      "topic": "hotel",
+      "claim_en": "A foreigner living or staying somewhere other than a hotel in China must register with the local public-security authority within 24 hours of moving in, either in person or through the person hosting them.",
+      "claim_zh": "外国人在旅馆以外的其他住所居住或者住宿的，应当在入住后二十四小时内由本人或者留宿人，向居住地的公安机关办理登记。",
+      "value": "within 24 hours; by the foreigner or the host",
+      "unit": "non-hotel stay",
+      "figure": "within 24 hours; by the foreigner or the host non-hotel stay",
+      "source": {
+        "name": "National Immigration Administration — Announcement No. 7 of 2026 on online accommodation registration for foreigners outside hotels (国家移民管理局公告2026年第7号)",
+        "url": "https://www.nia.gov.cn/n897453/c1806111/content.html"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 431
+    },
+    {
+      "id": 90,
+      "topic": "hotel",
+      "claim_en": "Since 21 September 2026, online accommodation registration for foreigners staying outside hotels has been available nationwide in China.",
+      "claim_zh": "自2026年9月21日起，全国推广网上办理外国人旅馆以外住宿登记。",
+      "value": "from 2026-09-21; nationwide",
+      "unit": "online rollout",
+      "figure": "from 2026-09-21; nationwide online rollout",
+      "source": {
+        "name": "National Immigration Administration — Announcement No. 7 of 2026 on online accommodation registration for foreigners outside hotels (国家移民管理局公告2026年第7号)",
+        "url": "https://www.nia.gov.cn/n897453/c1806111/content.html"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 432
+    },
+    {
+      "id": 91,
+      "topic": "hotel",
+      "claim_en": "Online accommodation registration can be done through the National Immigration Administration government service website, the 12367 app, and the 12367 WeChat or Alipay mini-programs.",
+      "claim_zh": "可通过国家移民管理局政务服务网站、\"移民局12367\"应用程序、\"移民局12367\"微信小程序或者支付宝小程序网上办理住宿登记。",
+      "value": "NIA website; 12367 app; WeChat/Alipay mini-program",
+      "unit": "channels",
+      "figure": "NIA website; 12367 app; WeChat/Alipay mini-program channels",
+      "source": {
+        "name": "National Immigration Administration — Announcement No. 7 of 2026 on online accommodation registration for foreigners outside hotels (国家移民管理局公告2026年第7号)",
+        "url": "https://www.nia.gov.cn/n897453/c1806111/content.html"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 433
+    },
+    {
+      "id": 92,
+      "topic": "hotel",
+      "claim_en": "A foreigner need not register again on returning to their own home, or to their usual residence within the validity of a residence or permanent-residence permit, after travelling abroad. Under the regulations, \"long-term\" means staying in China for more than 180 days.",
+      "claim_zh": "在中国境内自有住所居住、境内外旅行后返回该住所，或持居留证件在经常住所于证件有效期内返回，无需再次登记；\"长期\"指在中国境内居留超过180日。",
+      "value": "own/usual residence return exempt; long-term = over 180 days",
+      "unit": "repeat exemption",
+      "figure": "own/usual residence return exempt; long-term = over 180 days repeat exemption",
+      "source": {
+        "name": "National Immigration Administration — Policy interpretation of online accommodation registration (国家移民管理局网上办理住宿登记政策解读)",
+        "url": "https://www.nia.gov.cn/n794014/n1050181/n1050484/c1806139/content.html"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 437
+    },
+    {
+      "id": 93,
+      "topic": "accommodation",
+      "claim_en": "China had 7,716 star-rated hotels at the end of 2024; they reported CNY 155.73 billion in revenue, an average room rate of CNY 371.7 per room-night and 49.2% average occupancy.",
+      "claim_zh": "2024年末全国共有星级饭店7716家，全年营业收入1557.3亿元，平均房价371.7元/间夜，平均出租率49.2%。",
+      "value": "7,716 hotels; CNY 371.7/room-night; 49.2% occupancy",
+      "unit": "star-rated hotels 2024",
+      "figure": "7,716 hotels; CNY 371.7/room-night; 49.2% occupancy star-rated hotels 2024",
+      "source": {
+        "name": "Ministry of Culture and Tourism — 2024 Statistical Bulletin on Culture and Tourism Development (via gov.cn)",
+        "url": "https://www.gov.cn/lianbo/bumen/202505/content_7044342.htm"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 462
+    },
+    {
+      "id": 94,
+      "topic": "accommodation",
+      "claim_en": "China had 64,616 travel agencies at the end of 2024, with CNY 565.77 billion in revenue and CNY 3.78 billion in operating profit.",
+      "claim_zh": "2024年末全国共有旅行社64616家，全年营业收入5657.7亿元，营业利润37.8亿元。",
+      "value": "64,616 agencies; CNY 565.77bn revenue",
+      "unit": "travel agencies 2024",
+      "figure": "64,616 agencies; CNY 565.77bn revenue travel agencies 2024",
+      "source": {
+        "name": "Ministry of Culture and Tourism — 2024 Statistical Bulletin on Culture and Tourism Development (via gov.cn)",
+        "url": "https://www.gov.cn/lianbo/bumen/202505/content_7044342.htm"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 463
+    },
+    {
+      "id": 95,
+      "topic": "duty_free",
+      "claim_en": "Since 1 November 2025 Hainan duty-free shoppers aged 18 or over may use instant in-store pick-up any number of times within a calendar year if they have a departure record that year; island residents are defined as Chinese citizens holding Hainan ID/residence permit/social-security card and foreigners with a Hainan residence permit.",
+      "claim_zh": "自 2025 年 11 月 1 日起，一个自然年度内有离岛记录的岛内居民可不限次数购买「即购即提」离岛免税商品；岛内居民指年满18周岁、持海南省身份证/居住证/社保卡的中国公民，以及在海南工作生活持居留证的境外人士。",
+      "value": "unlimited instant pick-up with departure record",
+      "unit": "instant pick-up rule",
+      "figure": "unlimited instant pick-up with departure record instant pick-up rule",
+      "source": {
+        "name": "Ministry of Finance / GACC / STA — Announcement No. 9 of 2025 adjusting Hainan duty-free policy (via gov.cn 中国政府网政策库)",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202510/content_7044760.htm"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 500
+    },
+    {
+      "id": 96,
+      "topic": "duty_free",
+      "claim_en": "From 1 November 2025 Hainan duty-free departure-and-exit travellers (aged 18+, holding valid exit-entry documents and actually leaving the country) may buy duty-free goods counted within the CNY 100,000 annual quota; they collect only in designated airport/port areas and may not buy gold, silver or precious-metal products.",
+      "claim_zh": "自 2025 年 11 月 1 日起，年满18周岁、实际离境的「离岛且离境旅客」可享离岛免税，金额计入每年10万元额度且不限次数；仅在机场、港口码头指定区域提货并一次性随身携带，不得购买金银等贵重金属及制品。",
+      "value": "departure-and-exit; no precious metals",
+      "unit": "exit traveller rule",
+      "figure": "departure-and-exit; no precious metals exit traveller rule",
+      "source": {
+        "name": "Ministry of Finance / GACC / STA — Announcement No. 9 of 2025 adjusting Hainan duty-free policy (via gov.cn 中国政府网政策库)",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202510/content_7044760.htm"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 501
+    },
+    {
+      "id": 97,
+      "topic": "work",
+      "claim_en": "China replaced the two separate \"foreign expert work permit\" and \"foreigner employment permit\" schemes with a single Foreigner Work Permit; since 1 April 2017 the unified system has been implemented nationwide, and the permit is issued together with a Foreigner Work Permit Notice for visa and residence procedures.",
+      "claim_zh": "中国将\"外国专家来华工作许可\"与\"外国人入境就业许可\"整合为\"外国人来华工作许可\"；自 2017 年 4 月 1 日起全国统一实施，发放《外国人工作许可通知》和《外国人工作许可证》，凭证办理签证与居留手续。",
+      "value": "unified since 2017-04-01",
+      "unit": "system background",
+      "figure": "unified since 2017-04-01 system background",
+      "source": {
+        "name": "State Administration of Foreign Experts Affairs et al. — Notice on Full Implementation of the Work Permit System for Foreigners Working in China (杭州市人社局转载四部门《关于全面实施外国人来华工作许可制度的通知》外专发〔2017〕40号)",
+        "url": "https://hrss.hangzhou.gov.cn/art/2017/3/29/art_1229196644_1159480.html"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 506
+    },
+    {
+      "id": 98,
+      "topic": "work",
+      "claim_en": "Foreign workers in China are classified into three categories: A (high-end talent, no limits on age, education or work experience), B (professionals with a bachelor degree or above and at least 2 years of relevant experience, aged under 60, with possible relaxation in specified cases) and C (other foreign workers meeting domestic labour-market demand).",
+      "claim_zh": "来华工作外国人分三类：A类高端人才不受年龄、学历和工作经历限制；B类专业人才须学士及以上学位、2年及以上相关工作经历、不超过60周岁（特定情形可放宽）；C类为满足国内劳动力市场需求的其他外国人员。",
+      "value": "A / B / C categories",
+      "unit": "talent classification",
+      "figure": "A / B / C categories talent classification",
+      "source": {
+        "name": "Fuyang Municipal Government — conditions for employing foreign staff, quoting SAEA Work Permit Service Guide (阜阳市人民政府·聘用外国人员条件, 引外专发〔2017〕36号服务指南)",
+        "url": "https://www.fy.gov.cn/PolicyInFeedback/show/1387.html"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 507
+    },
+    {
+      "id": 99,
+      "topic": "work",
+      "claim_en": "A foreign worker in China must be at least 18, in good health, with no criminal record, have a definite employer in China and the professional skills or knowledge needed for the job; the work must meet China's economic and social needs as a scarce specialty.",
+      "claim_zh": "外国申请人须年满18周岁、身体健康、无犯罪记录、境内有确定用人单位、具备工作所需专业技能或知识水平；从事工作须符合经济社会发展需要，属国内急需紧缺专业人员。",
+      "value": "≥18; no criminal record",
+      "unit": "applicant conditions",
+      "figure": "≥18; no criminal record applicant conditions",
+      "source": {
+        "name": "Fuyang Municipal Government — conditions for employing foreign staff, quoting SAEA Work Permit Service Guide (阜阳市人民政府·聘用外国人员条件, 引外专发〔2017〕36号服务指南)",
+        "url": "https://www.fy.gov.cn/PolicyInFeedback/show/1387.html"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 509
+    },
+    {
+      "id": 100,
+      "topic": "duty_free",
+      "claim_en": "From 1 November 2025 the adjusted Hainan duty-free catalogue contains 47 categories: two new categories (pet supplies and portable musical instruments) were added, \"household air purifiers\" became \"small appliances\" (adding robot vacuums), wearables became \"electronic consumer products\" (adding cameras and micro-drones), and mice/keyboards were added to tablets.",
+      "claim_zh": "自2025年11月1日起，调整后海南离岛免税商品共47类：新增宠物用品、可随身携带的乐器2类；\"家用空气净化器及配件\"调整为\"小家电\"并增扫地机器人、吸尘器；\"穿戴设备等电子消费产品\"调整为\"电子消费产品\"并增数码摄影摄像器材及配件、微型无人机；\"平板电脑\"类增鼠标、键盘等数码配件。",
+      "value": "47 categories; +2 new categories",
+      "unit": "",
+      "figure": "47 categories; +2 new categories",
+      "source": {
+        "name": "Ministry of Finance / GACC / STA — Announcement No. 9 of 2025 adjusting Hainan duty-free policy (via gov.cn 中国政府网政策库)",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202510/content_7044760.htm"
+      },
+      "checked_on": "2025-10-15",
+      "recheck_by": "2028-10-15",
+      "added_from": "db-backfill",
+      "db_fact_id": 547
+    },
+    {
+      "id": 101,
+      "topic": "duty_free",
+      "claim_en": "Under Announcement No. 9 of 2025, six categories of domestic goods (silk scarves, apparel, footwear/headwear, coffee, ceramics and tea) sold in Hainan duty-free shops are treated as exports and qualify for VAT and consumption-tax refunds; the responsible operators may complete customs export declaration and tax refund procedures.",
+      "claim_zh": "海南离岛免税政策2025年第9号公告：具有离岛免税品经销资格的经营主体采购6类国产商品（丝巾、服装服饰、鞋帽、咖啡、陶瓷制品、茶）进入离岛免税店按政策销售，视同出口并退（免）增值税、消费税，可按规定向海关办理出口报关并向税务机关办理退税。",
+      "value": "6 domestic categories; VAT + consumption tax refund",
+      "unit": "",
+      "figure": "6 domestic categories; VAT + consumption tax refund",
+      "source": {
+        "name": "Ministry of Finance / GACC / STA — Announcement No. 9 of 2025 adjusting Hainan duty-free policy (via gov.cn 中国政府网政策库)",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202510/content_7044760.htm"
+      },
+      "checked_on": "2025-10-15",
+      "recheck_by": "2028-10-15",
+      "added_from": "db-backfill",
+      "db_fact_id": 548
+    },
+    {
+      "id": 102,
+      "topic": "duty_free",
+      "claim_en": "Hainan duty-free policy has a stock-flow provision: except for the adjustments in Announcement No. 9 of 2025, other content continues under Announcement No. 33 of 2020; the adjusted policy took effect on 1 November 2025.",
+      "claim_zh": "海南离岛免税政策延续性：除2025年第9号公告调整事项外，其他内容继续执行《财政部 海关总署 税务总局关于海南离岛旅客免税购物政策的公告》（2020年第33号）；调整后政策自2025年11月1日起执行。",
+      "value": "other terms per 2020 No.33; effective 2025-11-01",
+      "unit": "",
+      "figure": "other terms per 2020 No.33; effective 2025-11-01",
+      "source": {
+        "name": "Ministry of Finance / GACC / STA — Announcement No. 9 of 2025 adjusting Hainan duty-free policy (via gov.cn 中国政府网政策库)",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202510/content_7044760.htm"
+      },
+      "checked_on": "2025-10-15",
+      "recheck_by": "2028-10-15",
+      "added_from": "db-backfill",
+      "db_fact_id": 549
+    },
+    {
+      "id": 103,
+      "topic": "travel_cost",
+      "claim_en": "Civil aviation development fund is exempt for passengers on seven designated regional aircraft types (codes 208, D38, AT7, CRJ, ERJ, MA60, YN2) operating domestic regional routes.",
+      "claim_zh": "乘坐国内支线航班的旅客免征民航发展基金；\"国内支线航班\"指使用7种指定机型执飞的航班：大篷车(208)、DONIER328(D38)、ATR-72(AT7)、CRJ-200(CRJ)、ERJ145(ERJ)、新舟60(MA60)、运12(YN2)。",
+      "value": "7 regional aircraft types exempt",
+      "unit": "",
+      "figure": "7 regional aircraft types exempt",
+      "source": {
+        "name": "Ministry of Finance — Interim Measures for the Collection and Use of the Civil Aviation Development Fund (财综〔2012〕17号, State Council Gazette)",
+        "url": "https://www.gov.cn/gongbao/content/2012/content_2182764.htm"
+      },
+      "checked_on": "2012-03-17",
+      "recheck_by": "2029-03-17",
+      "added_from": "db-backfill",
+      "db_fact_id": 553
+    },
+    {
+      "id": 104,
+      "topic": "travel_cost",
+      "claim_en": "Airlines pay the civil aviation development fund by route class and maximum takeoff weight, at 1.15-4.60 yuan per kilometre; aircraft under 50 tonnes flying within a province or cross-province within 600 km pay half the applicable rate.",
+      "claim_zh": "航空公司按航线类别与飞机最大起飞全重缴纳民航发展基金，标准为1.15~4.60元/公里；最大起飞全重50吨以下的机型省内飞行或跨省600公里以内（含）的，按相应标准减半计征。",
+      "value": "CNY 1.15-4.60/km; half rate <50t",
+      "unit": "",
+      "figure": "CNY 1.15-4.60/km; half rate <50t",
+      "source": {
+        "name": "Ministry of Finance — Interim Measures for the Collection and Use of the Civil Aviation Development Fund (财综〔2012〕17号, State Council Gazette)",
+        "url": "https://www.gov.cn/gongbao/content/2012/content_2182764.htm"
+      },
+      "checked_on": "2012-03-17",
+      "recheck_by": "2029-03-17",
+      "added_from": "db-backfill",
+      "db_fact_id": 554
+    },
+    {
+      "id": 105,
+      "topic": "customs",
+      "claim_en": "China's \"Measures for the Levying of Customs Duty, VAT and Consumption Tax on Inbound Articles\" (Tariff Commission Announcement No. 11 of 2024) took effect on 1 December 2024, replacing the tax treatment of inbound articles under the new Customs Tariff Law. Personal reasonable-use inbound articles are taxed under a simplified consolidated rate.",
+      "claim_zh": "《进境物品关税、增值税、消费税征收办法》（税委会公告2024年第11号）自2024年12月1日起施行，是《关税法》配套文件；对个人合理自用的进境物品按简易办法征收关税、增值税、消费税，适用综合税率，不再保留\"进境物品进口税\"表述。",
+      "value": "effective 2024-12-01; simplified consolidated rate",
+      "unit": "",
+      "figure": "effective 2024-12-01; simplified consolidated rate",
+      "source": {
+        "name": "Tariff Commission of the State Council — Measures for the Levying of Customs Duty, VAT and Consumption Tax on Inbound Articles (Announcement No. 11 of 2024, via MOF official site)",
+        "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202411/t20241129_3948540.htm"
+      },
+      "checked_on": "2024-11-29",
+      "recheck_by": "2027-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 556
+    },
+    {
+      "id": 106,
+      "topic": "customs",
+      "claim_en": "Since 1 December 2024 the duty-free allowance for postal articles has been raised to RMB 2,000 (previously RMB 800 or 1,000), and postal articles with tax payable of RMB 50 or less are released duty-free. The luggage allowance remains RMB 5,000 for resident travellers and RMB 2,000 for non-residents.",
+      "claim_zh": "2024年12月1日起，寄递渠道进境物品限值由原800元、1000元统一提高至2000元；个人寄递物品应纳税额在50元以下的予以免税放行。居民旅客行李物品免税额度仍为5000元、非居民旅客2000元。",
+      "value": "postal limit RMB 2,000; tax-free under RMB 50",
+      "unit": "",
+      "figure": "postal limit RMB 2,000; tax-free under RMB 50",
+      "source": {
+        "name": "Tariff Commission of the State Council — explanation of the inbound-articles tax measures (Ministry of Finance official site, 2024-11-29)",
+        "url": "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202411/t20241129_3948545.htm"
+      },
+      "checked_on": "2024-11-29",
+      "recheck_by": "2027-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 557
+    },
+    {
+      "id": 107,
+      "topic": "social_insurance",
+      "claim_en": "Under MOHRSS Order No. 54 (effective 23 December 2024), a foreigner employed in China is defined as a non-Chinese national who lawfully works in China holding a Foreigner Work Permit, Foreign Correspondent Permit or other employment document plus a residence document, or a foreign permanent residence ID.",
+      "claim_zh": "人社部第54号令（2024年12月23日施行）明确：在中国境内就业的外国人，是指依法获得《外国人工作许可证》《外国常驻记者证》等就业证件和外国人居留证件，以及持外国人永久居留证件，在中国境内合法就业的非中国国籍人员。",
+      "value": "MOHRSS Order 54; work permit + residence doc",
+      "unit": "",
+      "figure": "MOHRSS Order 54; work permit + residence doc",
+      "source": {
+        "name": "Ministry of Human Resources and Social Security — Decision amending the Interim Measures for Social Insurance of Foreigners Employed in China (MOHRSS Order No. 54, 2024, via State Council Gazette)",
+        "url": "https://www.gov.cn/gongbao/2025/issue_11806/202501/content_6999379.html"
+      },
+      "checked_on": "2024-12-23",
+      "recheck_by": "2027-12-23",
+      "added_from": "db-backfill",
+      "db_fact_id": 571
+    },
+    {
+      "id": 108,
+      "topic": "social_insurance",
+      "claim_en": "China has signed bilateral social security agreements with 13 countries (11 in force: Germany, South Korea, Denmark, Finland, Canada, Switzerland, Netherlands, Spain, Luxembourg, Japan, Serbia; France and Kyrgyzstan not yet in force). From 15 September 2025 the application process for a Certificate of Coverage moved entirely online via the national social insurance platform, e-social security card or mobile 12333 APP; offline applications are no longer accepted.",
+      "claim_zh": "中国已与13国签署双边社会保障协定（德、韩、丹、芬、加、瑞、荷、西、卢、日、塞11国已生效，法国、吉尔吉斯斯坦尚未生效）。2025年9月15日起《参保证明》申领改为全程网办（国家社会保险公共服务平台、电子社保卡、掌上12333 APP），线下不再受理；连续两次核查有问题者再次申请的免缴期限最长1年。",
+      "value": "13 agreements / 11 in force; online-only from 2025-09-15",
+      "unit": "",
+      "figure": "13 agreements / 11 in force; online-only from 2025-09-15",
+      "source": {
+        "name": "Ministry of Human Resources and Social Security — notice on implementing bilateral social security agreements (2025-07-04, via Guangdong provincial government)",
+        "url": "https://com.gd.gov.cn/zcqggfwpt/zzfg/dwlw/content/post_4866617.html"
+      },
+      "checked_on": "2025-07-04",
+      "recheck_by": "2028-07-04",
+      "added_from": "db-backfill",
+      "db_fact_id": 573
+    },
+    {
+      "id": 109,
+      "topic": "tax",
+      "claim_en": "China's individual income tax has 7 special additional deductions on top of the RMB 5,000 monthly basic standard deduction: childcare for under-3s, child education, continuing education, serious medical treatment, housing loan interest or rent, and supporting elderly parents.",
+      "claim_zh": "中国个人所得税在每月5000元基本减除费用标准之外，设有7项专项附加扣除：3岁以下婴幼儿照护、子女教育、继续教育、大病医疗、住房贷款利息、住房租金、赡养老人。",
+      "value": "7 deductions + RMB 5,000 basic",
+      "unit": "",
+      "figure": "7 deductions + RMB 5,000 basic",
+      "source": {
+        "name": "State Council — notice raising individual income tax special additional deductions (国发〔2023〕13号, State Taxation Administration regulation database)",
+        "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html"
+      },
+      "checked_on": "2023-08-28",
+      "recheck_by": "2028-01-01",
+      "added_from": "db-backfill",
+      "db_fact_id": 574
+    },
+    {
+      "id": 110,
+      "topic": "tax",
+      "claim_en": "From 1 January 2023 the deduction for under-3 childcare and child education rose from RMB 1,000 to RMB 2,000 per child per month (RMB 24,000 per year), and for supporting elderly parents from RMB 2,000 to RMB 3,000 per month.",
+      "claim_zh": "自2023年1月1日起，3岁以下婴幼儿照护、子女教育专项附加扣除标准由每个婴幼儿（子女）每月1000元提高到2000元（每年2.4万元）；赡养老人标准由每月2000元提高到3000元。",
+      "value": "child RMB 2,000/mo; elderly RMB 3,000/mo",
+      "unit": "",
+      "figure": "child RMB 2,000/mo; elderly RMB 3,000/mo",
+      "source": {
+        "name": "State Council — notice raising individual income tax special additional deductions (国发〔2023〕13号, State Taxation Administration regulation database)",
+        "url": "https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html"
+      },
+      "checked_on": "2023-08-28",
+      "recheck_by": "2028-01-01",
+      "added_from": "db-backfill",
+      "db_fact_id": 575
+    },
+    {
+      "id": 111,
+      "topic": "tax",
+      "claim_en": "For the elderly-support deduction, only children deduct RMB 3,000 per month; non-only children share the RMB 3,000 among siblings with no individual share above RMB 1,500. For child-related deductions, parents may let one parent deduct 100 percent or split 50/50.",
+      "claim_zh": "赡养老人扣除：独生子女每月扣3000元；非独生子女与兄弟姐妹分摊每月3000元额度，每人不超过1500元。婴幼儿照护与子女教育扣除可由父母一方按100%扣除，或双方各按50%扣除。",
+      "value": "elderly only-child 3,000; shared max 1,500",
+      "unit": "",
+      "figure": "elderly only-child 3,000; shared max 1,500",
+      "source": {
+        "name": "State Taxation Administration — Announcement No. 14 of 2023 implementing the raised deductions (via gov.cn)",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202309/content_6901454.htm"
+      },
+      "checked_on": "2023-09-01",
+      "recheck_by": "2028-01-01",
+      "added_from": "db-backfill",
+      "db_fact_id": 576
+    },
+    {
+      "id": 112,
+      "topic": "driving",
+      "claim_en": "Under MPS Order No. 172 (effective 1 January 2025), a holder of an overseas driving licence may apply for the corresponding Chinese category if he or she accumulated 90 days or more of residence in the issuing country or region within one year when the licence was obtained; for large buses, heavy trailers or medium buses, the overseas licence must have been held for at least two years.",
+      "claim_zh": "公安部第172号令（2025年1月1日起施行）：持境外机动车驾驶证申请对应准驾车型中国驾照，须在取得该驾照时在核发国家或地区一年内累计居留90日以上；申请大型客车、重型牵引挂车、中型客车的，还须取得境外相应准驾车型驾照2年以上。",
+      "value": "90-day residence in issuing region; 2 years for large vehicles",
+      "unit": "",
+      "figure": "90-day residence in issuing region; 2 years for large vehicles",
+      "source": {
+        "name": "Ministry of Public Security — Order No. 172 amending the Provisions on the Application and Use of Motor Vehicle Driving Licences (effective 2025-01-01, State Council Gazette)",
+        "url": "https://www.gov.cn/gongbao/2025/issue_11866/202502/content_7004031.html"
+      },
+      "checked_on": "2025-01-01",
+      "recheck_by": "2028-01-01",
+      "added_from": "db-backfill",
+      "db_fact_id": 591
+    },
+    {
+      "id": 113,
+      "topic": "customs",
+      "claim_en": "The 2024 inbound-articles tax measures essentially carry over the existing regime: consolidated tax rates remain at current levels, the duty-free allowance is broadly unchanged, the number of duty-free cigars carried in was reduced, and certain product classifications were fine-tuned.",
+      "claim_zh": "2024年《进境物品关税、增值税、消费税征收办法》基本平移现行制度：综合税率水平维持现行标准，免税数额总体不变，降低可免税携带进境的雪茄数量，对个别商品归类进行微调，并细化分类计价、申报纳税等程序规定。",
+      "value": "rates unchanged; fewer duty-free cigars",
+      "unit": "",
+      "figure": "rates unchanged; fewer duty-free cigars",
+      "source": {
+        "name": "Tariff Commission of the State Council — explanation of inbound-articles tax measures (Ministry of Finance, 2024-11-29)",
+        "url": "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202411/t20241129_3948545.htm"
+      },
+      "checked_on": "2024-11-29",
+      "recheck_by": "2027-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 592
     }
   ]
 }
