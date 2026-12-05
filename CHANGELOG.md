@@ -3,6 +3,16 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_on` date changing with it.
 
+## 2026-12-05 — DB backfill
+
+- 6 entries appended from the site's curated `verified_facts` (source URLs already re-checked at DB ingest). Append-only, deduped by claim+source.
+
+
+## 2026-12-05 — DB value sync (drift corrected)
+
+- #47 `duty_free`: Hainan island duty-free shopping: each departing traveller aged 16 or … → Hainan island duty-free shopping: since 1 November 2025 each departing… (DB checked 2026-11-28)
+- Direction: DB `verified_facts` re-checked later than the repo row; DB is authoritative. Figures were silently stale here until now.
+
 ## 2026-12-04 — incremental sync from published articles
 
 - 1 entries added from official-source sentences in newly published articles; 0 candidates skipped (unreachable/non-official/duplicate source).
