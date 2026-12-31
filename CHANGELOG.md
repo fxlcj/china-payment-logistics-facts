@@ -3,6 +3,10 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_on` date changing with it.
 
+## 2026-12-31 — DB backfill
+
+- 7 entries appended from the site's curated `verified_facts` (source URLs already re-checked at DB ingest). Append-only, deduped by claim+source.
+
 ## 2026-12-18 — DB value sync (drift corrected)
 
 - #7 `payment`: Alipay with a foreign card: 3000 CNY per transaction, 50000 CNY per mo… → Alipay with a foreign card: CNY 3,000 per transaction, CNY 50,000 per … (DB checked 2026-12-17)
