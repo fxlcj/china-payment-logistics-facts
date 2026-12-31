@@ -4,7 +4,7 @@ A reference for the everyday-China rules foreign visitors most often get wrong: 
 
 Every figure below carries **the official source that states it** and **the date it was last checked**. If you copy a number anywhere, copy the check date with it — that is what makes the number verifiable at all.
 
-- `facts.json` — the same 117 entries, machine-readable
+- `facts.json` — the same 149 entries, machine-readable
 - The parent guide for these rules: <https://jiunotes.top/en/life/>
 - How entries are kept current: see [Maintenance](#maintenance)
 
