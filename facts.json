@@ -7,7 +7,7 @@
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Payment, Parcel & Security Rules\", checked 2026-11-10, https://jiunotes.top/en/life/",
   "note": "Every entry carries the official source that states it and the date it was last checked. Rules and figures change without announcement; compare checked_on against your travel date.",
-  "count": 130,
+  "count": 149,
   "facts": [
     {
       "id": 1,
@@ -2055,6 +2055,329 @@
       "recheck_by": "2027-06-27",
       "added_from": "db-backfill",
       "db_fact_id": 9031
+    },
+    {
+      "id": 131,
+      "topic": "transport_hotline",
+      "claim_en": "China's 12328 is a nationwide public transport service supervision hotline for complaints and information on road transport (including urban passenger transport), waterways and related services; railway, civil aviation and postal services use their own hotlines instead.",
+      "claim_zh": "12328是全国统一的交通运输服务监督电话，受理道路运输（含城市客运）、水路等领域的投诉举报与咨询；铁路、民航、邮政另有各自服务电话。",
+      "value": "12328",
+      "unit": "national transport supervision hotline",
+      "figure": "12328 national transport supervision hotline",
+      "source": {
+        "name": "Ministry of Transport — Measures for Administration of the 12328 Transport Service Supervision Hotline, Art. 2 & 3",
+        "url": "https://xxgk.mot.gov.cn/2020/xzgfxwj/202304/t20230424_3809195.html"
+      },
+      "checked_on": "2026-11-26",
+      "recheck_by": "2027-05-26",
+      "added_from": "db-backfill",
+      "db_fact_id": 360
+    },
+    {
+      "id": 132,
+      "topic": "express",
+      "claim_en": "A courier company in China must publish its contact details and handle a customer complaint within 7 days of receiving it, informing the customer of the outcome; users may also complain about prohibited-item handling and identity checks.",
+      "claim_zh": "快递企业须公布联系方式、提供业务咨询和快件查询；用户对服务质量不满可投诉，企业须自接到投诉之日起7日内处理并告知用户。",
+      "value": "7",
+      "unit": "days to handle a courier complaint",
+      "figure": "7 days to handle a courier complaint",
+      "source": {
+        "name": "State Council Gazette — Express Delivery Interim Regulations, Art. 28",
+        "url": "https://www.gov.cn/gongbao/content/2019/content_5468949.htm"
+      },
+      "checked_on": "2026-11-26",
+      "recheck_by": "2027-05-26",
+      "added_from": "db-backfill",
+      "db_fact_id": 381
+    },
+    {
+      "id": 133,
+      "topic": "consumer_rights",
+      "claim_en": "Chinas nationwide consumer-complaint channels are the national 12315 online platform, the 12315 hotline, and the postal address or service window published by the market-supervision authority; a complaint and a report of a violation are handled separately.",
+      "claim_zh": "向市场监督管理部门提出投诉举报，应通过全国12315平台、12315热线电话或公布的邮寄地址、受理窗口等渠道；投诉与举报内容同时提出的分别处理。",
+      "value": "12315",
+      "unit": "national consumer complaint platform and hotline",
+      "figure": "12315 national consumer complaint platform and hotline",
+      "source": {
+        "name": "State Council Gazette — Measures for Handling Market-Supervision Complaints and Reports, Art. 8 & 9 (Order No. 121, eff. 15 Apr 2026)",
+        "url": "https://www.gov.cn/gongbao/2026/issue_12686/202604/content_7066102.html"
+      },
+      "checked_on": "2026-11-26",
+      "recheck_by": "2027-05-26",
+      "added_from": "db-backfill",
+      "db_fact_id": 383
+    },
+    {
+      "id": 134,
+      "topic": "consumer_rights",
+      "claim_en": "To file a 12315 complaint in China you must give your real name, phone number and mailing address, the business name and address, and a specific claim with the facts supporting the consumer dispute; the authority may ask for identity documents to verify who you are.",
+      "claim_zh": "提出12315投诉须提供投诉人姓名、电话号码、通讯地址等真实身份信息，被投诉人名称（姓名）、地址，以及具体投诉请求和消费者权益争议事实依据；部门可要求提供身份证明材料核验真实身份。",
+      "value": "3",
+      "unit": "parties of information a complainant must provide",
+      "figure": "3 parties of information a complainant must provide",
+      "source": {
+        "name": "State Council Gazette — Market-Supervision Complaint Measures, Art. 10 (2026)",
+        "url": "https://www.gov.cn/gongbao/2026/issue_12686/202604/content_7066102.html"
+      },
+      "checked_on": "2026-11-26",
+      "recheck_by": "2027-05-26",
+      "added_from": "db-backfill",
+      "db_fact_id": 384
+    },
+    {
+      "id": 135,
+      "topic": "consumer_rights",
+      "claim_en": "The market-supervision authority in China must decide within 7 working days of receiving a 12315 complaint whether to accept it, and tell the complainant; if rejected it must give the reason and other dispute-resolution routes.",
+      "claim_zh": "市场监督管理部门须自收到12315投诉之日起7个工作日内作出受理或不予受理决定并告知投诉人；不予受理须说明理由并告知其他解决消费者权益争议的途径。",
+      "value": "7",
+      "unit": "working days to decide on accepting a complaint",
+      "figure": "7 working days to decide on accepting a complaint",
+      "source": {
+        "name": "State Council Gazette — Market-Supervision Complaint Measures, Art. 15 (2026)",
+        "url": "https://www.gov.cn/gongbao/2026/issue_12686/202604/content_7066102.html"
+      },
+      "checked_on": "2026-11-26",
+      "recheck_by": "2027-05-26",
+      "added_from": "db-backfill",
+      "db_fact_id": 385
+    },
+    {
+      "id": 136,
+      "topic": "consumer_rights",
+      "claim_en": "A 12315 complaint in China is mediated only with the consent of both parties, and the mediation ends within 60 days of acceptance if no agreement is reached; a claim is not accepted if more than three years have passed since the consumer knew of the infringement.",
+      "claim_zh": "12315投诉经双方同意以调解方式处理，自投诉受理之日起60日内未达成调解协议的终止调解；自知道权益受侵害之日起超过三年的投诉不予受理。",
+      "value": "60 / 3",
+      "unit": "days to end mediation / years claim time limit",
+      "figure": "60 / 3 days to end mediation / years claim time limit",
+      "source": {
+        "name": "State Council Gazette — Market-Supervision Complaint Measures, Art. 16 & 23 (2026)",
+        "url": "https://www.gov.cn/gongbao/2026/issue_12686/202604/content_7066102.html"
+      },
+      "checked_on": "2026-11-26",
+      "recheck_by": "2027-05-26",
+      "added_from": "db-backfill",
+      "db_fact_id": 386
+    },
+    {
+      "id": 137,
+      "topic": "pet_entry",
+      "claim_en": "Pets subject to quarantine must enter through a port with quarantine facilities and undergo 30 days of quarantine at a customs-designated facility (the detention period counts toward the 30 days). Pets that fail quarantine, exceed the limit, lack the required certificates, or enter through an unequipped port may be returned within a time limit or destroyed.",
+      "claim_zh": "需隔离检疫的宠物应从建设有隔离检疫设施的口岸入境，在海关指定隔离场隔离检疫 30 天（截留期限计入在内）。超限额、不能提供两证、从不具隔离设施口岸入境或隔离检疫不合格的，海关限期退回或销毁。",
+      "value": "30 days at designated facility",
+      "unit": "pet quarantine",
+      "figure": "30 days at designated facility pet quarantine",
+      "source": {
+        "name": "General Administration of Customs — Announcement No. 5 of 2019 on pet entry quarantine (海关总署公告2019年第5号，via gov.cn 中国政府网政策库)",
+        "url": "https://www.gov.cn/zhengce/zhengceku/2019-11/04/content_5448320.htm"
+      },
+      "checked_on": "2026-11-27",
+      "recheck_by": "2029-11-27",
+      "added_from": "db-backfill",
+      "db_fact_id": 408
+    },
+    {
+      "id": 138,
+      "topic": "pet_entry",
+      "claim_en": "For a pet from a non-designated country or region to be exempt from quarantine, it needs a valid microchip plus a rabies antibody test report from a customs-recognized laboratory showing a titre of at least 0.5 IU/ml. The blood sample for the antibody test must be taken no earlier than the second rabies vaccination, and the report is valid for one year from the sampling date.",
+      "claim_zh": "来自非指定国家或地区的宠物免于隔离检疫，须有有效电子芯片，并提供中国海关采信实验室出具的狂犬病抗体检测报告（抗体滴度或免疫抗体量须在 0.5 IU/ml 以上）。抗体检测采血日期应不早于第 2 次狂犬病疫苗接种（可同日或晚于），检测报告自采血日起 1 年内有效。",
+      "value": "≥0.5 IU/ml; sample ≥2nd vaccination; valid 1 year",
+      "unit": "rabies antibody test",
+      "figure": "≥0.5 IU/ml; sample ≥2nd vaccination; valid 1 year rabies antibody test",
+      "source": {
+        "name": "General Administration of Customs — Announcement No. 5 of 2019 on pet entry quarantine (海关总署公告2019年第5号，via gov.cn 中国政府网政策库)",
+        "url": "https://www.gov.cn/zhengce/zhengceku/2019-11/04/content_5448320.htm"
+      },
+      "checked_on": "2026-11-27",
+      "recheck_by": "2029-11-27",
+      "added_from": "db-backfill",
+      "db_fact_id": 410
+    },
+    {
+      "id": 139,
+      "topic": "transport_hotline",
+      "claim_en": "China Railway's passenger service hotline is 12306. The national number is supplemented by 18 regional railway customer-service centres reachable as <area code>-12306 (for example 010-12306 in Beijing, 021-12306 in Shanghai, 020-12306 in Guangzhou); 12306 is also the membership hotline of the railway frequent-traveller programme.",
+      "claim_zh": "铁路客运服务热线为 12306；另有 18 个铁路局客户服务中心，拨打「区号-12306」（如北京 010-12306、上海 021-12306、广州 020-12306）。12306 同时也是「铁路畅行」常旅客会员服务热线。",
+      "value": "12306 / <area code>-12306",
+      "unit": "railway hotline",
+      "figure": "12306 / <area code>-12306 railway hotline",
+      "source": {
+        "name": "China Railway 12306 — Customer Service Centre telephone directory (中国铁路12306 客户服务中心客服电话)",
+        "url": "https://www.12306.cn/index/view/infos/service_number.html"
+      },
+      "checked_on": "2026-11-27",
+      "recheck_by": "2029-11-27",
+      "added_from": "db-backfill",
+      "db_fact_id": 412
+    },
+    {
+      "id": 140,
+      "topic": "transport_hotline",
+      "claim_en": "The national civil-aviation service-quality supervision hotline is 12326, operated by the CAAC Consumer Affairs Centre. It supervises how airlines and airports handle complaints; it does not replace the airlines' and airports' own complaint channels, which remain the first point of contact. The parallel platform is www.12326.cn (website and app).",
+      "claim_zh": "全国民航服务质量监督电话为 12326，由民航局消费者事务中心运营，督促航空公司和机场妥善处理旅客投诉；它不是航空公司、机场投诉电话的替代者，后者仍是投诉第一渠道。配套平台为民航服务质量监督平台（www.12326.cn 网站及 APP）。",
+      "value": "12326 / www.12326.cn",
+      "unit": "civil aviation hotline",
+      "figure": "12326 / www.12326.cn civil aviation hotline",
+      "source": {
+        "name": "Civil Aviation Museum of China — passenger rights and complaint FAQ (中国民航博物馆·民航科普100问)",
+        "url": "http://www.caacmuseum.cn/Education/Science/KPZS/202408/t20240820_2348.html"
+      },
+      "checked_on": "2026-12-20",
+      "recheck_by": "2029-11-27",
+      "added_from": "db-backfill",
+      "db_fact_id": 413
+    },
+    {
+      "id": 141,
+      "topic": "transport_hotline",
+      "claim_en": "A complaint to the CAAC via 12326 must concern public air-transport passenger service, give the complainant's real name, ID and valid contact details, state a specific request and the facts in dispute, and be filed within six months of the event. Disputes already in court or arbitration, or already closed, are not accepted.",
+      "claim_zh": "向民航局 12326 投诉须属公共航空运输旅客服务投诉，提供投诉人真实姓名、身份证件信息及有效联系方式，有具体投诉请求和争议事实，且自投诉事项发生之日起 6 个月内提出；法院或仲裁机构正在审理、已结案的不予受理。",
+      "value": "within 6 months",
+      "unit": "aviation complaint conditions",
+      "figure": "within 6 months aviation complaint conditions",
+      "source": {
+        "name": "Civil Aviation Museum of China — passenger rights and complaint FAQ (中国民航博物馆·民航科普100问)",
+        "url": "http://www.caacmuseum.cn/Education/Science/KPZS/202408/t20240820_2348.html"
+      },
+      "checked_on": "2026-12-20",
+      "recheck_by": "2029-11-27",
+      "added_from": "db-backfill",
+      "db_fact_id": 414
+    },
+    {
+      "id": 142,
+      "topic": "transport_hotline",
+      "claim_en": "Postal and courier service complaints use the 12305 postal consumer complaint hotline (or the 12345 municipal service hotline), the sswz.spb.gov.cn website or the WeChat mini program. A user should first complain to the company and appeal to the postal authority only if dissatisfied or if no response arrives within seven days; the postal authority replies within 30 days.",
+      "claim_zh": "邮政、快递服务申诉可拨 12305 邮政业消费者申诉热线或 12345 政务服务便民热线，也可登录 sswz.spb.gov.cn 网站或「邮政业消费者申诉」微信小程序。须先向企业投诉，对企业处理不满意或超过 7 日未处理再申诉；邮政管理部门自接到申诉之日起 30 日内作出答复。",
+      "value": "12305 / 12345; 7-day first complaint; 30-day reply",
+      "unit": "postal complaint hotline",
+      "figure": "12305 / 12345; 7-day first complaint; 30-day reply postal complaint hotline",
+      "source": {
+        "name": "Shaanxi Provincial Postal Administration — postal consumer complaint tips (陕西省邮政管理局·邮政业消费者申诉提示)",
+        "url": "https://sn.spb.gov.cn/shanxsyzglj/c104073/c104076/202203/a5922c883b7140c398a411344d2d56c3.shtml"
+      },
+      "checked_on": "2026-11-27",
+      "recheck_by": "2029-11-27",
+      "added_from": "db-backfill",
+      "db_fact_id": 415
+    },
+    {
+      "id": 143,
+      "topic": "express",
+      "claim_en": "If a courier item in China cannot be delivered, the company must return it to the sender or dispose of it as the sender directs; an undeliverable letter unclaimed for more than 6 months is destroyed under postal-authority supervision.",
+      "claim_zh": "快件无法投递的，经营快递业务的企业应当退回寄件人或者根据寄件人的要求进行处理；无法投递又无法退回的信件，自确认无法退回之日起超过6个月无人认领的，在邮政管理部门监督下销毁。",
+      "value": "undeliverable: return; letter 6 months then destroyed",
+      "unit": "Art. 26",
+      "figure": "undeliverable: return; letter 6 months then destroyed Art. 26",
+      "source": {
+        "name": "State Council Gazette — Express Delivery Interim Regulations (Order No. 697 of the State Council, rev. 2019)",
+        "url": "https://www.gov.cn/gongbao/content/2019/content_5468949.htm"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 450
+    },
+    {
+      "id": 144,
+      "topic": "express",
+      "claim_en": "If you are unhappy with a courier service in China, the company must handle your complaint and tell you the result within 7 days of receiving it.",
+      "claim_zh": "用户对快递服务质量不满意的，可以向经营快递业务的企业投诉，经营快递业务的企业应当自接到投诉之日起7日内予以处理并告知用户。",
+      "value": "complaint handled within 7 days",
+      "unit": "Art. 28",
+      "figure": "complaint handled within 7 days Art. 28",
+      "source": {
+        "name": "State Council Gazette — Express Delivery Interim Regulations (Order No. 697 of the State Council, rev. 2019)",
+        "url": "https://www.gov.cn/gongbao/content/2019/content_5468949.htm"
+      },
+      "checked_on": "2026-11-28",
+      "recheck_by": "2027-05-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 451
+    },
+    {
+      "id": 145,
+      "topic": "transport_hotline",
+      "claim_en": "Under the State Council guiding opinion on consolidating local government hotlines, the 12328 national transport service supervision hotline was merged into the unified 12345 service: the number is retained and runs in parallel (\"dual-number\"), with its call seats managed under 12345. Citizens may call either 12328 or 12345 for transport issues.",
+      "claim_zh": "国办优化地方政务服务便民热线指导意见：全国交通运输服务监督电话12328按\"双号并行\"并入12345热线统一管理，保留号码；市民遇到交通类问题既可拨12328也可拨12345，话务座席统一归并到地方12345热线。",
+      "value": "12328 dual-number with 12345",
+      "unit": "",
+      "figure": "12328 dual-number with 12345",
+      "source": {
+        "name": "State Council — guiding opinion on consolidating local government service hotlines (policy briefing, 2021-01-07, via gov.cn)",
+        "url": "https://www.gov.cn/zhengce/2021-01/08/content_5577884.htm"
+      },
+      "checked_on": "2021-01-08",
+      "recheck_by": "2027-01-08",
+      "added_from": "db-backfill",
+      "db_fact_id": 577
+    },
+    {
+      "id": 146,
+      "topic": "transport_hotline",
+      "claim_en": "The 2021 guideline requires all local government hotlines (except emergency numbers 110, 119, 120, 122) to be consolidated into the unified \"12345 government service convenience hotline\" providing 7x24-hour manual service; 32 State Council department hotlines are merged by overall incorporation, dual-number or sub-centre models.",
+      "claim_zh": "2021年国办指导意见要求除110、119、120、122等紧急热线外，政务服务便民热线归并为统一的\"12345政务服务便民热线\"，提供7×24小时全天候人工服务；国务院部门设在地方接听的32条热线按整体并入、双号并行、设分中心三种方式归并。",
+      "value": "12345 7x24; 32 department hotlines",
+      "unit": "",
+      "figure": "12345 7x24; 32 department hotlines",
+      "source": {
+        "name": "State Council — guiding opinion on consolidating local government service hotlines (policy briefing, 2021-01-07, via gov.cn)",
+        "url": "https://www.gov.cn/zhengce/2021-01/08/content_5577884.htm"
+      },
+      "checked_on": "2021-01-08",
+      "recheck_by": "2027-01-08",
+      "added_from": "db-backfill",
+      "db_fact_id": 578
+    },
+    {
+      "id": 147,
+      "topic": "transport_hotline",
+      "claim_en": "The national tax service hotline 12366 is merged into the local 12345 hotline as a sub-centre, retaining its number and call seats; 12345 handles general inquiries and transfers professional tax matters to the 12366 sub-centre.",
+      "claim_zh": "全国税务系统统一服务热线12366以分中心形式归并到所在地的12345热线，保留号码和话务座席；12345热线回答一般性咨询，相对专业的税务问题通过三方转接、派发工单等方式由12366分中心办理。",
+      "value": "12366 as 12345 sub-centre",
+      "unit": "",
+      "figure": "12366 as 12345 sub-centre",
+      "source": {
+        "name": "State Council — guiding opinion on consolidating local government service hotlines (policy briefing, 2021-01-07, via gov.cn)",
+        "url": "https://www.gov.cn/zhengce/2021-01/08/content_5577884.htm"
+      },
+      "checked_on": "2021-01-08",
+      "recheck_by": "2027-01-08",
+      "added_from": "db-backfill",
+      "db_fact_id": 579
+    },
+    {
+      "id": 148,
+      "topic": "pet_entry",
+      "claim_en": "Customs Announcement No. 5 of 2019 took effect on 1 May 2019, with four annexes: quarantine requirements, recognised rabies-antibody testing labs, a pet information form, and a list of quarantine ports. The lists are subject to Customs updates.",
+      "claim_zh": "海关总署公告2019年第5号《关于进一步规范携带宠物入境检疫监管工作的公告》自2019年5月1日起施行，附4份文件：携带入境宠物检疫要求、采信狂犬病抗体检测实验室名单、携带进境宠物信息登记表、具备隔离检疫条件的口岸名单；具体名单以海关总署公布为准。",
+      "value": "",
+      "unit": "",
+      "figure": "",
+      "source": {
+        "name": "海关总署 / 中国政府网",
+        "url": "https://www.gov.cn/zhengce/zhengceku/2019-11/04/content_5448320.htm"
+      },
+      "checked_on": "2026-11-29",
+      "recheck_by": "2028-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 702
+    },
+    {
+      "id": 149,
+      "topic": "pet_entry",
+      "claim_en": "Customs Announcement 2019 No.5: pets ordered into quarantine stay at the designated facility for 30 days, detention time included, withthroughout Customs oversight; non-compliant animals are repatriated or destroyed.",
+      "claim_zh": "海关总署2019年第5号公告：需隔离的入境宠物在指定隔离场呆满30天（含截留期），海关全程监督；隔离不合格的限期退回或销毁。",
+      "value": "",
+      "unit": "",
+      "figure": "",
+      "source": {
+        "name": "海关总署 / 中国政府网",
+        "url": "https://www.gov.cn/zhengce/zhengceku/2019-11/04/content_5448320.htm"
+      },
+      "checked_on": "2026-11-29",
+      "recheck_by": "2028-11-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 704
     }
   ]
 }
